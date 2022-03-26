@@ -5,7 +5,7 @@ Parserは非同期ジェネレータ関数であり，引数（以降DVIファ�
 1. PREを出力
 1. POST_POSTを出力
 1. POSTを出力
-1. DVIファイルにおいて（POSTとPOST_POSTを**除く**）POSTとPOST_POSTの間にある命令をすべて出力
-1. 指定されたページの（BOPとEOPを**含む**）BOPとEOPの間にある命令をすべて出力
+1. DVIファイルにおいて（POSTとPOST_POSTを**除く**）POSTとPOST_POSTの間にある命令を順番に出力
+1. 指定されたページの（BOPとEOPを**含む**）BOPとEOPの間にある命令を順番に出力
 
 上記の仕様から，eopとbop，およびeopとpostの間にある命令は読み飛ばされうる．これによって読み飛ばされうるのはfnt_def#とnopだけなので，LoaderとReducerが「fnt_def#は必ず2回入力される」と仮定して実装されていない限り，問題は生じない．
